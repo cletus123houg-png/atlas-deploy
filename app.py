@@ -12,7 +12,7 @@ import atlas_core as core
 
 NOMBRE = "ATLAS"
 VERSION = "0.2"
-MODELO = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODELO = os.environ.get("GEMINI_MODEL","gemini-3.5-flash-lite" )
 API_KEY = os.environ.get("GEMINI_API_KEY")
 
 cliente = genai.Client(api_key=API_KEY) if API_KEY else None
