@@ -370,7 +370,7 @@ with gr.Blocks(
             chat = gr.Chatbot(
                 height=450,
                 label="ATLAS",
-                type="messages"
+                
             )
 
             entrada = gr.Textbox(
